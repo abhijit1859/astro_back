@@ -1,0 +1,10 @@
+export enum RemedyCategory {
+  MANTRA = 'MANTRA',
+  GEMSTONE = 'GEMSTONE',
+  CHARITY = 'CHARITY',
+  FASTING = 'FASTING',
+  PUJA = 'PUJA',
+  YANTRA = 'YANTRA',
+  LIFESTYLE = 'LIFESTYLE',
+  MEDITATION = 'MEDITATION',
+}

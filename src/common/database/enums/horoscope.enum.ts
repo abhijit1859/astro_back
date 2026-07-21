@@ -1,0 +1,21 @@
+export enum HoroscopePeriod {
+  DAILY = 'DAILY',
+  WEEKLY = 'WEEKLY',
+  MONTHLY = 'MONTHLY',
+  YEARLY = 'YEARLY',
+}
+
+export enum ZodiacSign {
+  ARIES = 'ARIES',
+  TAURUS = 'TAURUS',
+  GEMINI = 'GEMINI',
+  CANCER = 'CANCER',
+  LEO = 'LEO',
+  VIRGO = 'VIRGO',
+  LIBRA = 'LIBRA',
+  SCORPIO = 'SCORPIO',
+  SAGITTARIUS = 'SAGITTARIUS',
+  CAPRICORN = 'CAPRICORN',
+  AQUARIUS = 'AQUARIUS',
+  PISCES = 'PISCES',
+}

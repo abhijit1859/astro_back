@@ -1,0 +1,5 @@
+
+
+> @astroapp/server@0.0.1 lint
+> eslint "{src,test}/**/*.ts"
+
